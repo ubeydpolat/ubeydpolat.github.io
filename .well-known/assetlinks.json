@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ubeydpolat.okuma",
+      "sha256_cert_fingerprints": [
+        "4F:50:98:D1:45:5B:00:5F:45:26:82:8A:70:4B:63:87:D8:D8:62:FC:36:80:CB:1C:A4:BB:89:71:C3:B3:C8:20"
+      ]
+    }
+  }
+]
