@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.ubeydpolat.okuma",
       "sha256_cert_fingerprints": [
-        "4F:50:98:D1:45:5B:00:5F:45:26:82:8A:70:4B:63:87:D8:D8:62:FC:36:80:CB:1C:A4:BB:89:71:C3:B3:C8:20"
+        "4F:50:98:D1:45:5B:00:5F:45:26:82:8A:70:4B:63:87:D8:D8:62:FC:36:80:CB:1C:A4:BB:89:71:C3:B3:C8:20",
+        "A4:EF:16:37:5E:30:F6:CF:69:7B:17:CE:02:CD:29:D6:F7:3A:6B:3D:D7:11:E6:F0:EF:50:66:EB:82:20:CD:48"
       ]
     }
   }
